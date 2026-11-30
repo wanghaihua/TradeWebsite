@@ -78,6 +78,20 @@
         });
     }
 
+    function initStickyHeaderState() {
+        const header = document.querySelector('header.navigation');
+        if (!header) {
+            return;
+        }
+
+        function syncHeader() {
+            header.classList.toggle('is-scrolled', window.scrollY > 36);
+        }
+
+        window.addEventListener('scroll', syncHeader, { passive: true });
+        syncHeader();
+    }
+
     function initScrollToTop() {
         const button = document.getElementById('scroll-to-top');
 
@@ -522,6 +536,7 @@
 
     onReady(function () {
         initNavToggle();
+        initStickyHeaderState();
         initScrollToTop();
         initCounters();
         initTestimonialCarousels();
