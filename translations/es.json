@@ -85,7 +85,22 @@
     "home_flow_step3_title": "Controlar producción",
     "home_flow_step3_desc": "Seguimiento de hitos, revisión de empaque, puntos de inspección y fotos de carga.",
     "home_flow_step4_title": "Embarcar con documentos",
-    "home_flow_step4_desc": "Coordinamos factura, packing list, booking updates y documentos de exportación."
+    "home_flow_step4_desc": "Coordinamos factura, packing list, booking updates y documentos de exportación.",
+    "home_faq_subtitle": "Preguntas frecuentes de compra",
+    "home_faq_title": "Respuestas directas sobre abastecimiento tissue y OEM.",
+    "home_faq_desc": "Datos comerciales clave sobre MOQ, plazos de producción, opciones de fibra, molinos en China y Vietnam y documentación de exportación.",
+    "faq_q1": "¿Cuál es el MOQ típico de Yame para pedidos tissue de marca privada?",
+    "faq_a1": "El pedido mínimo típico es 1 contenedor 20GP para servilletas dispensador, servilletas de cena/cóctel y wipers foodservice, y 1 contenedor 40HQ para papel higiénico, toallas de cocina y pañuelos faciales.",
+    "faq_q2": "¿Cuál es el plazo de producción habitual antes del embarque?",
+    "faq_a2": "Tras aprobar especificaciones y arte, el plazo típico es de 15–25 días para papel higiénico y toallas de cocina, 15–20 días para servilletas y wipers, y 20–30 días para pañuelos faciales en caja o bolsillo.",
+    "faq_q3": "¿Qué opciones de fibra y cumplimiento normativo ofrece Yame?",
+    "faq_a3": "Suministramos pulpa virgen de madera 100%, pulpa de bambú y fibra reciclada, con opciones trazables FSC / PEFC, control por lote ISO 9001 y materiales aptos para contacto alimentario FDA / LFGB.",
+    "faq_q4": "¿Por qué Yame opera con molinos tanto en China como en Vietnam?",
+    "faq_a4": "Contar con molinos asociados en China y Vietnam ayuda a los importadores a equilibrar costo puesto en destino, requisitos arancelarios, especialización por línea y continuidad en reórdenes.",
+    "faq_q5": "¿Cómo revisa Yame el empaque OEM y el cumplimiento de marca privada?",
+    "faq_a5": "Antes de imprimir y producir en masa, revisamos ubicación del código de barras, paneles de idioma del mercado objetivo, conteo por caja, marcas de embarque y estándar de pallets.",
+    "faq_q6": "¿Qué controles de calidad y documentos de exportación se entregan?",
+    "faq_a6": "La inspección pre-embarque verifica gramaje, unión de capas, conteo de hojas, absorción y sellado, junto con fotos de carga en contenedor, factura comercial, packing list y actualizaciones de reserva."
   },
   "about": {
     "about_btn": "Conocer Más",

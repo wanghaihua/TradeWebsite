@@ -1,0 +1,29 @@
+# Yame Paper
+
+> Procurement-ready B2B tissue paper sourcing, private-label OEM packaging review, pre-shipment quality control, and export coordination backed by China and Vietnam mill partnerships.
+
+Yame Paper has 18+ years of export experience serving 60+ global markets and 300+ OEM / private-label tissue programs across retail, hospitality (away-from-home / AFH), and foodservice channels.
+
+## Core Pages
+
+- [Home](https://yamepaper.com/): Value proposition, interactive quote brief builder, core capabilities, compliance readiness, order flow, and procurement FAQ.
+- [Product Catalog & Specifications](https://yamepaper.com/project.html): Six core B2B tissue categories (Bath Tissue, Dispenser Napkin, Facial Tissue, Food Service Wiper, Napkin Paper, Towel Paper) with typical specs, MOQs, lead times, and channel applications.
+- [OEM, Packaging & Export Services](https://yamepaper.com/service.html): Six-step order execution workflow covering spec alignment, artwork/barcode review, mill QC, loading checks, and export documentation.
+- [About Yame](https://yamepaper.com/about.html): Company background, China & Vietnam mill network, category focus, and repeat-order supply discipline.
+- [Contact & Quotation Brief](https://yamepaper.com/contact.html): Structured quotation brief builder with Email, WhatsApp, and copy-to-clipboard workflows.
+
+## Key Commercial Facts
+
+- **Origin & Mill Network**: Partner mills in China and Vietnam
+- **Core Categories**: Toilet / bath tissue, kitchen towel rolls, dispenser napkins, dinner & cocktail napkins, boxed & pocket facial tissue, foodservice wiping rolls, and jumbo parent rolls
+- **Fiber Options**: 100% virgin wood pulp, bamboo pulp, and recycled fiber (FSC / PEFC traceable options available)
+- **Compliance & QC**: ISO 9001 batch mill checks, FDA / LFGB food-contact suitable material options, pre-shipment inspection and loading photos
+- **Typical MOQ**: `1 x 20GP` (dispenser napkins, napkin paper, foodservice wipers) or `1 x 40HQ` (bath tissue, kitchen towels, facial tissue)
+- **Typical Lead Time**: `15–25 days` (bath tissue & kitchen towels), `15–20 days` (napkins & wipers), `20–30 days` (facial tissue)
+- **Supported Inquiry Languages**: English, Chinese (Simplified), Spanish
+- **Direct Contact**: penny.liao@yametissue.com | Tel: +86 18678139489 | WhatsApp: +852 5445 2984
+- **Office Address**: B-1306, Fortune Plaza, Zhengyang Road, Zhoucun Dist, Zibo, Shandong, China
+
+## Full Reference
+
+- [Complete Structured Knowledge Pack (llms-full.txt)](https://yamepaper.com/llms-full.txt): Detailed product specification tables, 6-step execution workflow, compliance matrix, and procurement FAQ in a single file.

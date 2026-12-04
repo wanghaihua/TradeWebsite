@@ -9,7 +9,9 @@
 	<meta name="description" content="Build private-label tissue programs with Yame: toilet tissue, towels, napkins and facial tissue supported by mill sourcing, packaging review, QC and export coordination.">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 	<meta name="author" content="Yame Paper">
+	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 	<link rel="canonical" href="https://yamepaper.com/">
+	<link rel="alternate" type="text/plain" title="LLMs.txt" href="https://yamepaper.com/llms.txt">
 
 	<!-- Open Graph & Social Sharing -->
 	<meta property="og:type" content="website">
@@ -42,21 +44,112 @@
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
-		"@type": "Organization",
-		"name": "Yame Paper",
-		"url": "https://yamepaper.com/",
-		"email": "penny.liao@yametissue.com",
-		"telephone": "+86 18678139489",
-		"address": {
-			"@type": "PostalAddress",
-			"streetAddress": "B-1306, Fortune Plaza, Zhengyang Road, Zhoucun Dist",
-			"addressLocality": "Zibo",
-			"addressRegion": "Shandong",
-			"addressCountry": "CN"
-		},
-		"sameAs": [
-			"https://www.instagram.com/liaozhiping1018",
-			"https://www.youtube.com/@Pennyliao-z5h"
+		"@graph": [
+			{
+				"@type": "Organization",
+				"@id": "https://yamepaper.com/#organization",
+				"name": "Yame Paper",
+				"alternateName": "Yame Tissue",
+				"url": "https://yamepaper.com/",
+				"logo": "https://yamepaper.com/images/favicon.png",
+				"image": "https://yamepaper.com/images/about/sourcing-showcase.jpg",
+				"description": "B2B tissue paper sourcing, private-label OEM packaging review, pre-shipment QC and export coordination partner with China and Vietnam mill capacity, 18+ years export experience and 60+ markets served.",
+				"email": "penny.liao@yametissue.com",
+				"telephone": "+86 18678139489",
+				"areaServed": "Worldwide",
+				"knowsAbout": [
+					"Toilet Tissue OEM Manufacturing",
+					"Private-Label Tissue Packaging",
+					"Kitchen Towel Rolls",
+					"Dispenser Napkins",
+					"Facial Tissue Export",
+					"Foodservice Wiping Rolls",
+					"China and Vietnam Paper Mill Sourcing"
+				],
+				"address": {
+					"@type": "PostalAddress",
+					"streetAddress": "B-1306, Fortune Plaza, Zhengyang Road, Zhoucun Dist",
+					"addressLocality": "Zibo",
+					"addressRegion": "Shandong",
+					"addressCountry": "CN"
+				},
+				"contactPoint": [
+					{
+						"@type": "ContactPoint",
+						"contactType": "sales",
+						"email": "penny.liao@yametissue.com",
+						"telephone": "+86 18678139489",
+						"availableLanguage": ["English", "Chinese", "Spanish"],
+						"areaServed": "Worldwide"
+					}
+				],
+				"sameAs": [
+					"https://www.instagram.com/liaozhiping1018",
+					"https://www.youtube.com/@Pennyliao-z5h"
+				]
+			},
+			{
+				"@type": "WebSite",
+				"@id": "https://yamepaper.com/#website",
+				"url": "https://yamepaper.com/",
+				"name": "Yame Paper",
+				"inLanguage": ["en", "zh", "es"],
+				"publisher": { "@id": "https://yamepaper.com/#organization" }
+			},
+			{
+				"@type": "FAQPage",
+				"@id": "https://yamepaper.com/#faq",
+				"mainEntity": [
+					{
+						"@type": "Question",
+						"name": "What is Yame's typical MOQ for private-label tissue orders?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "Typical minimum order quantity is 1 x 20GP container for dispenser napkins, dinner/cocktail napkin paper, and foodservice wipers, and 1 x 40HQ container for bath tissue, kitchen towel rolls, and boxed or pocket facial tissue."
+						}
+					},
+					{
+						"@type": "Question",
+						"name": "What is the typical production lead time before shipment?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "After specification and artwork sign-off, typical lead time is 15-25 days for bath tissue and kitchen towels, 15-20 days for dispenser napkins, dinner napkins and wipers, and 20-30 days for boxed or pocket facial tissue."
+						}
+					},
+					{
+						"@type": "Question",
+						"name": "Which pulp, fiber and compliance options can Yame supply?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "We supply 100% virgin wood pulp, bamboo pulp, and recycled fiber options. Traceable FSC / PEFC fiber programs, ISO 9001 batch mill QC, and FDA / LFGB food-contact suitable options are available by product line."
+						}
+					},
+					{
+						"@type": "Question",
+						"name": "Why does Yame work with both China and Vietnam tissue mills?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "Dual-origin mill partnerships in China and Vietnam help importers balance landed pricing, regional tariff requirements, category specialization, and uninterrupted repeat-order supply during peak seasons."
+						}
+					},
+					{
+						"@type": "Question",
+						"name": "How does Yame handle private-label OEM packaging and compliance review?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "Before mass printing or production, our team reviews barcode placement, target-market language panels, inner and outer pack counts, carton shipping marks, and palletization standards to prevent costly rework."
+						}
+					},
+					{
+						"@type": "Question",
+						"name": "What quality control checks and export documents are provided?",
+						"acceptedAnswer": {
+							"@type": "Answer",
+							"text": "Pre-shipment inspection covers grammage, ply bonding, sheet count, absorbency, and pack sealing, paired with container loading photos, commercial invoice, packing list, and vessel booking updates."
+						}
+					}
+				]
+			}
 		]
 	}
 	</script>
@@ -64,7 +157,7 @@
 
 <body data-page="home">
 
-	<div data-site-header></div>
+	<div data-site-header><noscript><nav aria-label="Primary navigation"><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="service.html">Services</a> | <a href="project.html">Products</a> | <a href="contact.html">Contact</a></nav></noscript></div>
 	<script>window.SiteLayout.renderHeaderMount();</script>
 
 	<main id="main-content">
@@ -418,6 +511,48 @@
 			</div>
 		</section>
 
+		<section class="home-faq" id="faq">
+			<div class="container">
+				<div class="row align-items-end mb-5">
+					<div class="col-lg-7">
+						<div class="section-title mb-lg-0">
+							<span class="h6 text-color" data-i18n="home_faq_subtitle">Procurement FAQ</span>
+							<h2 class="mt-3 content-title" data-i18n="home_faq_title">Direct answers to common tissue sourcing &amp; OEM questions.</h2>
+						</div>
+					</div>
+					<div class="col-lg-5">
+						<p class="home-section-intro" data-i18n="home_faq_desc">Key commercial details around MOQ, production lead times, fiber options, China &amp; Vietnam mill sourcing, and export documentation.</p>
+					</div>
+				</div>
+				<div class="home-faq-list">
+					<details class="home-faq-item" open>
+						<summary data-i18n="faq_q1">What is Yame's typical MOQ for private-label tissue orders?</summary>
+						<p data-i18n="faq_a1">Typical minimum order quantity is 1 x 20GP container for dispenser napkins, dinner/cocktail napkin paper, and foodservice wipers, and 1 x 40HQ container for bath tissue, kitchen towel rolls, and boxed or pocket facial tissue.</p>
+					</details>
+					<details class="home-faq-item" open>
+						<summary data-i18n="faq_q2">What is the typical production lead time before shipment?</summary>
+						<p data-i18n="faq_a2">After specification and artwork sign-off, typical lead time is 15–25 days for bath tissue and kitchen towels, 15–20 days for dispenser napkins, dinner napkins and wipers, and 20–30 days for boxed or pocket facial tissue.</p>
+					</details>
+					<details class="home-faq-item">
+						<summary data-i18n="faq_q3">Which pulp, fiber and compliance options can Yame supply?</summary>
+						<p data-i18n="faq_a3">We supply 100% virgin wood pulp, bamboo pulp, and recycled fiber options. Traceable FSC / PEFC fiber programs, ISO 9001 batch mill QC, and FDA / LFGB food-contact suitable options are available by product line.</p>
+					</details>
+					<details class="home-faq-item">
+						<summary data-i18n="faq_q4">Why does Yame work with both China and Vietnam tissue mills?</summary>
+						<p data-i18n="faq_a4">Dual-origin mill partnerships in China and Vietnam help importers balance landed pricing, regional tariff requirements, category specialization, and uninterrupted repeat-order supply during peak seasons.</p>
+					</details>
+					<details class="home-faq-item">
+						<summary data-i18n="faq_q5">How does Yame handle private-label OEM packaging and compliance review?</summary>
+						<p data-i18n="faq_a5">Before mass printing or production, our team reviews barcode placement, target-market language panels, inner and outer pack counts, carton shipping marks, and palletization standards to prevent costly rework.</p>
+					</details>
+					<details class="home-faq-item">
+						<summary data-i18n="faq_q6">What quality control checks and export documents are provided?</summary>
+						<p data-i18n="faq_a6">Pre-shipment inspection covers grammage, ply bonding, sheet count, absorbency, and pack sealing, paired with container loading photos, commercial invoice, packing list, and vessel booking updates.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
 		<section class="home-final-cta">
 			<div class="container">
 				<div class="home-final-cta__inner">
@@ -435,7 +570,7 @@
 		</section>
 	</main>
 
-	<div data-site-footer></div>
+	<div data-site-footer><noscript><footer><p>Yame Paper — B-1306, Fortune Plaza, Zhengyang Road, Zhoucun Dist, Zibo, Shandong, China | Email: <a href="mailto:penny.liao@yametissue.com">penny.liao@yametissue.com</a> | Tel: +86 18678139489 | <a href="llms.txt">LLMs.txt</a></p></footer></noscript></div>
 	<script>window.SiteLayout.renderFooterMount();</script>
 
 	<script src="js/lang-switch.js"></script>

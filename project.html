@@ -9,7 +9,9 @@
   <meta name="description" content="Browse Yame's tissue product range, including bath tissue, dispenser napkins, facial tissue, kitchen towels and foodservice wiping solutions.">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="author" content="Yame Paper">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://yamepaper.com/project.html">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://yamepaper.com/llms.txt">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yame Paper">
@@ -38,15 +40,130 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "Yame B2B Tissue Product Catalog",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Bath Tissue" },
-      { "@type": "ListItem", "position": 2, "name": "Dispenser Napkin" },
-      { "@type": "ListItem", "position": 3, "name": "Facial Tissue" },
-      { "@type": "ListItem", "position": 4, "name": "Food Service Wiper" },
-      { "@type": "ListItem", "position": 5, "name": "Napkin Paper" },
-      { "@type": "ListItem", "position": 6, "name": "Towel Paper" }
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://yamepaper.com/project.html",
+        "url": "https://yamepaper.com/project.html",
+        "name": "Yame B2B Tissue Product Catalog",
+        "description": "Commercial tissue specifications, fiber options, MOQs, and typical lead times for retail, hospitality and foodservice procurement."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yamepaper.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://yamepaper.com/project.html" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Yame B2B Tissue Product Portfolio",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Product",
+              "name": "Bath Tissue (Toilet Tissue)",
+              "category": "Toilet Tissue",
+              "image": "https://yamepaper.com/images/portfolio/bath-tissue.jpg",
+              "description": "2-4 ply, 150-400 sheets toilet tissue solutions in virgin wood, recycled or bamboo pulp for retail and hospitality channels.",
+              "material": "Virgin wood pulp / Recycled pulp / Bamboo pulp",
+              "brand": { "@type": "Brand", "name": "Yame Paper" },
+              "additionalProperty": [
+                { "@type": "PropertyValue", "name": "MOQ", "value": "1 x 40HQ" },
+                { "@type": "PropertyValue", "name": "Typical Lead Time", "value": "15-25 days" },
+                { "@type": "PropertyValue", "name": "Application", "value": "Retail & hospitality" }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Product",
+              "name": "Dispenser Napkin",
+              "category": "Foodservice Napkins",
+              "image": "https://yamepaper.com/images/portfolio/dispenser-napkin.jpg",
+              "description": "1-2 ply folded dispenser napkin solutions designed for QSR, fast food and canteen supply chains.",
+              "brand": { "@type": "Brand", "name": "Yame Paper" },
+              "additionalProperty": [
+                { "@type": "PropertyValue", "name": "MOQ", "value": "1 x 20GP" },
+                { "@type": "PropertyValue", "name": "Typical Lead Time", "value": "15-20 days" },
+                { "@type": "PropertyValue", "name": "Application", "value": "QSR & canteen" }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Product",
+              "name": "Facial Tissue",
+              "category": "Facial Tissue",
+              "image": "https://yamepaper.com/images/portfolio/facial-tissue.jpg",
+              "description": "2-3 ply softness-focused boxed and pocket facial tissue with private-label artwork support.",
+              "brand": { "@type": "Brand", "name": "Yame Paper" },
+              "additionalProperty": [
+                { "@type": "PropertyValue", "name": "MOQ", "value": "1 x 40HQ" },
+                { "@type": "PropertyValue", "name": "Typical Lead Time", "value": "20-30 days" },
+                { "@type": "PropertyValue", "name": "Application", "value": "Retail & household" }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Product",
+              "name": "Food Service Wiper",
+              "category": "Commercial Wiping Rolls",
+              "image": "https://yamepaper.com/images/portfolio/food-service-wiper.jpg",
+              "description": "Durable multi-use wiping rolls engineered for commercial kitchen and industrial cleaning.",
+              "brand": { "@type": "Brand", "name": "Yame Paper" },
+              "additionalProperty": [
+                { "@type": "PropertyValue", "name": "MOQ", "value": "1 x 20GP" },
+                { "@type": "PropertyValue", "name": "Typical Lead Time", "value": "15-20 days" },
+                { "@type": "PropertyValue", "name": "Application", "value": "Kitchen & cleaning" }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Product",
+              "name": "Napkin Paper",
+              "category": "Table Napkins",
+              "image": "https://yamepaper.com/images/portfolio/napkin-paper.jpg",
+              "description": "Dinner, cocktail and luncheon paper napkins for restaurants, hotels and hospitality events.",
+              "brand": { "@type": "Brand", "name": "Yame Paper" },
+              "additionalProperty": [
+                { "@type": "PropertyValue", "name": "MOQ", "value": "1 x 20GP" },
+                { "@type": "PropertyValue", "name": "Typical Lead Time", "value": "15-20 days" },
+                { "@type": "PropertyValue", "name": "Application", "value": "Restaurant & events" }
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "Product",
+              "name": "Towel Paper (Kitchen Towel)",
+              "category": "Kitchen Towels",
+              "image": "https://yamepaper.com/images/portfolio/towel-paper.jpg",
+              "description": "1-3 ply embossed high-absorbency kitchen towel rolls with customizable core size and pack count.",
+              "brand": { "@type": "Brand", "name": "Yame Paper" },
+              "additionalProperty": [
+                { "@type": "PropertyValue", "name": "MOQ", "value": "1 x 40HQ" },
+                { "@type": "PropertyValue", "name": "Typical Lead Time", "value": "15-25 days" },
+                { "@type": "PropertyValue", "name": "Application", "value": "Retail & foodservice" }
+              ]
+            }
+          }
+        ]
+      }
     ]
   }
   </script>
@@ -54,7 +171,7 @@
 
 <body data-page="products">
 
-  <div data-site-header></div>
+  <div data-site-header><noscript><nav aria-label="Primary navigation"><a href="index.html">Home</a> | <a href="about.html">About Us</a> | <a href="service.html">Services</a> | <a href="project.html">Products</a> | <a href="contact.html">Contact</a></nav></noscript></div>
   <script>window.SiteLayout.renderHeaderMount();</script>
 
   <main id="main-content">
@@ -296,7 +413,7 @@
     </section>
   </main>
 
-  <div data-site-footer></div>
+  <div data-site-footer><noscript><footer><p>Yame Paper — B2B Tissue Products | Email: <a href="mailto:penny.liao@yametissue.com">penny.liao@yametissue.com</a> | <a href="llms.txt">LLMs.txt</a></p></footer></noscript></div>
   <script>window.SiteLayout.renderFooterMount();</script>
 
   <script src="js/lang-switch.js"></script>

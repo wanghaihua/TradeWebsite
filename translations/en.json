@@ -85,7 +85,22 @@
     "home_flow_step3_title": "Control production",
     "home_flow_step3_desc": "Track production milestones, packaging checks, inspection points and loading photos.",
     "home_flow_step4_title": "Ship with documents",
-    "home_flow_step4_desc": "Coordinate invoice, packing list, booking updates and export documents for handover."
+    "home_flow_step4_desc": "Coordinate invoice, packing list, booking updates and export documents for handover.",
+    "home_faq_subtitle": "Procurement FAQ",
+    "home_faq_title": "Direct answers to common tissue sourcing & OEM questions.",
+    "home_faq_desc": "Key commercial details around MOQ, production lead times, fiber options, China & Vietnam mill sourcing, and export documentation.",
+    "faq_q1": "What is Yame's typical MOQ for private-label tissue orders?",
+    "faq_a1": "Typical minimum order quantity is 1 x 20GP container for dispenser napkins, dinner/cocktail napkin paper, and foodservice wipers, and 1 x 40HQ container for bath tissue, kitchen towel rolls, and boxed or pocket facial tissue.",
+    "faq_q2": "What is the typical production lead time before shipment?",
+    "faq_a2": "After specification and artwork sign-off, typical lead time is 15–25 days for bath tissue and kitchen towels, 15–20 days for dispenser napkins, dinner napkins and wipers, and 20–30 days for boxed or pocket facial tissue.",
+    "faq_q3": "Which pulp, fiber and compliance options can Yame supply?",
+    "faq_a3": "We supply 100% virgin wood pulp, bamboo pulp, and recycled fiber options. Traceable FSC / PEFC fiber programs, ISO 9001 batch mill QC, and FDA / LFGB food-contact suitable options are available by product line.",
+    "faq_q4": "Why does Yame work with both China and Vietnam tissue mills?",
+    "faq_a4": "Dual-origin mill partnerships in China and Vietnam help importers balance landed pricing, regional tariff requirements, category specialization, and uninterrupted repeat-order supply during peak seasons.",
+    "faq_q5": "How does Yame handle private-label OEM packaging and compliance review?",
+    "faq_a5": "Before mass printing or production, our team reviews barcode placement, target-market language panels, inner and outer pack counts, carton shipping marks, and palletization standards to prevent costly rework.",
+    "faq_q6": "What quality control checks and export documents are provided?",
+    "faq_a6": "Pre-shipment inspection covers grammage, ply bonding, sheet count, absorbency, and pack sealing, paired with container loading photos, commercial invoice, packing list, and vessel booking updates."
   },
   "about": {
     "about_btn": "Learn More",

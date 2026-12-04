@@ -1,7 +1,48 @@
+# Yame Paper — Search Engine & AI Crawler Directives
+# AI-readable site summary: https://yamepaper.com/llms.txt
+# Full structured reference: https://yamepaper.com/llms-full.txt
+
 User-agent: *
 Allow: /
 Disallow: /pricing.html
 Disallow: /test-translation.html
 Disallow: /translation-editor.html
+
+# Explicitly welcome AI search & retrieval crawlers on public business pages
+User-agent: GPTBot
+Allow: /
+Disallow: /pricing.html
+Disallow: /test-translation.html
+Disallow: /translation-editor.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /pricing.html
+Disallow: /test-translation.html
+Disallow: /translation-editor.html
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /pricing.html
+Disallow: /test-translation.html
+Disallow: /translation-editor.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /pricing.html
+Disallow: /test-translation.html
+Disallow: /translation-editor.html
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
 
 Sitemap: https://yamepaper.com/sitemap.xml
